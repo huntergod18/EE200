@@ -1,8 +1,7 @@
 # Q3 Report: Sonic Signatures — An Audio Fingerprinting System
 
-**Course:** [Your Course Name]  
-**Student:** [Your Name]  
-**Date:** [Submission Date]
+**Course:** EE200  
+**Student:** ABHINAV BAJPAI 
 
 ---
 
