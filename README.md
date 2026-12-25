@@ -1,2 +1,1 @@
-# EE200
-Course projects for EE200: Signals, Systems and Networks at IIT Kanpur, covering image processing, ECG signal analysis, and audio fingerprinting.
+EE200: Signals, Systems and Networks — Course Project | IIT Kanpur. Implementations and analysis of image processing, ECG signal analysis, and audio fingerprinting.
